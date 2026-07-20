@@ -3,7 +3,7 @@
 **Contribution Number:** [2]  
 **Student:** [Ambonique Thomas]  
 **Issue:** [https://github.com/actualbudget/actual/issues/1483]  
-**Status:** [Phase I] [In Progress]
+**Status:** [Phase II] [In Progress]
 
 ---
 
@@ -25,19 +25,19 @@ After reading the issue and some of the files, I feel confident that I can conve
 
 ### Problem Description
 
-[In your own words, what's broken or missing?]
+[There are some Javascript files that need converting to Typescript. The functionality of the converted Typescript file should not change and more than 1 Javascriptr file should int be converted in 1 pull request. The Typescript file should follow the Code Style in the Contribution page.]
 
 ### Expected Behavior
 
-[What should happen?]
+[The Typescript files should have the same output as the Javascript files.]
 
 ### Current Behavior
 
-[What actually happens?]
+[The file that I picked queries the data for the project. The queries should work the same after the conversion.]
 
 ### Affected Components
 
-[Which parts of the codebase are involved?]
+[packages/api/app/query.js, will be converted to packages/api/app/query.ts]
 
 ---
 
@@ -45,7 +45,7 @@ After reading the issue and some of the files, I feel confident that I can conve
 
 ### Environment Setup
 
-[Notes on setting up your local development environment - challenges you faced, how you solved them]
+[On a linux machine I couldn't get the appimage to work. I thought I had to learn how to use Docker based on the installation guide. I was able to follow the steps on the Contribution Page where I could use the web application.]
 
 ### Steps to Reproduce
 
