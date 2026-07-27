@@ -3,7 +3,7 @@
 **Contribution Number:** [2]  
 **Student:** [Ambonique Thomas]  
 **Issue:** [https://github.com/actualbudget/actual/issues/1483]  
-**Status:** [Phase II] [In Progress]
+**Status:** [Phase III] [In Progress]
 
 ---
 
@@ -49,13 +49,13 @@ After reading the issue and some of the files, I feel confident that I can conve
 
 ### Steps to Reproduce
 
-1. [Step 1]
-2. [Step 2]
-3. [Observed result]
+1. [Read the Code Style page to match how other developers have written their code.]
+2. [Create the new query.ts file and convert from the old query.js file.]
+3. [Create test cases or unit tests to make sure that the file is working with the rest of the code base.]
 
 ### Reproduction Evidence
 
-- **Commit showing reproduction:** [Link to commit in your fork]
+- **Commit showing reproduction:** [https://github.com/AmboThom/actual]
 - **Screenshots/logs:** [If applicable]
 - **My findings:** [What you discovered during reproduction]
 
@@ -65,29 +65,28 @@ After reading the issue and some of the files, I feel confident that I can conve
 
 ### Analysis
 
-[Your analysis of the root cause - what's causing the issue?]
+[There's no problem, the maintainer would like to update the codebase to Typescript.]
 
 ### Proposed Solution
 
-[High-level description of your fix approach]
+[Rewrite query.js to query.ts to match the rest of the codebase.]
 
 ### Implementation Plan
 
 Using UMPIRE framework (adapted):
 
-**Understand:** [Restate the problem]
+**Understand:** [Typescript Migration]
 
 **Match:** [What similar patterns/solutions exist in the codebase?]
 
 **Plan:** [Step-by-step implementation plan]
 
-1. [Modify file X to do Y]
-2. [Add function Z]
-3. [Update tests]
+1. [Modify query.js to query.ts]
+2. [Update tests]
 
 **Implement:** [Link to your branch/commits as you work]
 
-**Review:** [Self-review checklist - does it follow the project's contribution guidelines?]
+**Review:** [Self-review checklist - does it follow the project's contribution guidelines? Yes]
 
 **Evaluate:** [How will you verify it works?]
 
@@ -114,9 +113,9 @@ Using UMPIRE framework (adapted):
 
 ## Implementation Notes
 
-### Week [X] Progress
+### Week [2] Progress
 
-[What you built this week, challenges faced, decisions made]
+[I build the new query.ts file but I never did test cases for a large program. Im learning how to do test cases now and asking claude to verify if the cases are made well.]
 
 ### Week [Y] Progress
 
